@@ -34,8 +34,8 @@ export function ThemeToggle() {
       className="h-9 w-9"
       aria-label="Toggle theme"
     >
-      {theme === "dark" ? (
-        <Moon className="h-4 w-4 transition-all" />
+      {theme === "light" ? (
+        <Moon className="h-4 w-4 transition-all" fill="currentColor" />
       ) : (
         <Sun className="h-4 w-4 transition-all" />
       )}
