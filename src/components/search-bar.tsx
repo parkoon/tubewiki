@@ -20,17 +20,15 @@ export function SearchBar({ value, onChange }: SearchBarProps) {
           Search through popular tutorials and technical content
         </p>
       </div>
-      <div className="flex flex-col sm:flex-row gap-3">
-        <div className="relative flex-1">
-          <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-          <Input
-            type="text"
-            placeholder="Search videos, channels, topics..."
-            value={value}
-            onChange={(e) => onChange(e.target.value)}
-            className="pl-10 h-12 text-base"
-          />
-        </div>
+      <div className="relative flex-1">
+        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+        <Input
+          type="text"
+          placeholder="Search videos, channels, topics..."
+          value={value}
+          onChange={(e) => onChange(e.target.value)}
+          className="pl-10 h-12 text-base"
+        />
       </div>
     </div>
   );
