@@ -5,7 +5,6 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
 import { Video } from "@/data/videos";
 import { Eye, ThumbsUp } from "lucide-react";
 
@@ -15,7 +14,7 @@ interface VideoCardProps {
 
 export function VideoCard({ video }: VideoCardProps) {
   return (
-    <Card className="overflow-hidden transition-all hover:shadow-lg hover:scale-[1.02] cursor-pointer group">
+    <Card className="overflow-hidden transition-all hover:shadow-md cursor-pointer group">
       <a
         href={video.url}
         target="_blank"
@@ -23,10 +22,11 @@ export function VideoCard({ video }: VideoCardProps) {
         className="block"
       >
         <div className="relative aspect-video overflow-hidden bg-zinc-100 dark:bg-zinc-800">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={video.thumbnail}
             alt={video.title}
-            className="object-cover transition-transform group-hover:scale-105"
+            className="object-cover transition-transform group-hover:scale-102"
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
         </div>
