@@ -13,7 +13,7 @@ export function SearchBar({ value, onChange }: SearchBarProps) {
   return (
     <div className="w-full max-w-4xl mx-auto mb-12">
       <div className="mb-6 text-center">
-        <h2 className="text-2xl font-semibold mb-2 text-foreground">
+        <h2 className="text-2xl mb-2 text-foreground">
           Which video would you like to explore?
         </h2>
         <p className="text-muted-foreground text-sm">
