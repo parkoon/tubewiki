@@ -31,10 +31,6 @@ export function SearchBar({ value, onChange }: SearchBarProps) {
             className="pl-10 h-12 text-base"
           />
         </div>
-        <Button size="lg" className="h-12 gap-2">
-          <Plus className="h-4 w-4" />
-          Add Video
-        </Button>
       </div>
     </div>
   );
