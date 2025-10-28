@@ -30,7 +30,7 @@ export function VideoCard({ video }: VideoCardProps) {
             sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
           />
         </div>
-        <CardHeader className="pb-3">
+        <CardHeader className="py-3">
           <CardTitle className="line-clamp-2 text-lg leading-tight">
             {video.title}
           </CardTitle>
