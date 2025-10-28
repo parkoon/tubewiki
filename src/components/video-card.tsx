@@ -14,7 +14,7 @@ interface VideoCardProps {
 
 export function VideoCard({ video }: VideoCardProps) {
   return (
-    <Card className="overflow-hidden transition-all hover:shadow-md cursor-pointer group">
+    <Card className="overflow-hidden transition-all hover:shadow-md cursor-pointer group pt-0">
       <a
         href={video.url}
         target="_blank"
