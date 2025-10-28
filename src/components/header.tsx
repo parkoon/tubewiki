@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 export function Header() {
   return (
@@ -9,9 +10,12 @@ export function Header() {
             Tube<span className="text-primary">Wiki</span>
           </h1>
         </div>
-        <Button variant="outline" size="sm">
-          Index your videos
-        </Button>
+        <div className="flex items-center gap-2">
+          <Button variant="outline" size="sm">
+            Index your videos
+          </Button>
+          <ThemeToggle />
+        </div>
       </div>
     </header>
   );
